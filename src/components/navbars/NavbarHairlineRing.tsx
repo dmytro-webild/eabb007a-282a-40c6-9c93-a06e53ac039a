@@ -26,7 +26,7 @@ const NavbarHairlineRing = ({ brand = "FS 60P", logoSrc, button = { text: "Reser
       <div className="mx-auto flex h-[4.5rem] w-[var(--container)] items-center justify-between gap-[clamp(1rem,2vw,2rem)] lg:h-[5.5rem]">
         <a href="#" className="flex min-w-0 shrink items-center">
           {logoSrc ? (
-            <img src={logoSrc} alt={brand} loading="eager" decoding="async" className="h-[1.25rem] w-auto max-w-[8rem] object-contain" />
+            <img src={logoSrc} alt={brand} loading="eager" decoding="async" className="h-[1.6rem] lg:h-[1.85rem] w-auto max-w-[14rem] object-contain" />
           ) : (
             <p className="truncate text-[length:var(--text-small)] font-light uppercase leading-none tracking-[0.18em] [font-family:var(--font-heading)] pb-[0.2em] -mb-[0.2em]">{brand}</p>
           )}

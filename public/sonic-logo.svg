@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 44" fill="none">
+  <g transform="translate(2, 6)">
+    <!-- Central illumination core -->
+    <circle cx="16" cy="16" r="3.5" fill="currentColor" />
+    <!-- Inner audio / light arc -->
+    <path d="M 16 7.5 A 8.5 8.5 0 0 1 16 24.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none" opacity="0.95" />
+    <path d="M 16 7.5 A 8.5 8.5 0 0 0 16 24.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none" opacity="0.95" />
+    <!-- Outer audio / light arc -->
+    <path d="M 16 2.5 A 13.5 13.5 0 0 1 16 29.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none" opacity="0.55" />
+    <path d="M 16 2.5 A 13.5 13.5 0 0 0 16 29.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none" opacity="0.55" />
+    <!-- Subtle top & bottom glow accent ticks -->
+    <line x1="16" y1="0" x2="16" y2="1.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" opacity="0.7" />
+    <line x1="16" y1="30.5" x2="16" y2="32" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" opacity="0.7" />
+  </g>
+  <!-- Sonic Illumination Wordmark -->
+  <text x="46" y="27" fill="currentColor" font-family="'Space Grotesk', 'Inter', system-ui, sans-serif" font-size="15" font-weight="600" letter-spacing="4">SONIC ILLUMINATION</text>
+</svg>

@@ -8,6 +8,7 @@ export default function Layout() {
       <header data-webild-section="Header">
         <NavbarHairlineRing
           brand="Sonic Illumination"
+          logoSrc="/sonic-logo.svg"
           button={{
             text: "Free Consultation",
             href: "#contact"
@@ -44,7 +45,7 @@ export default function Layout() {
               title: "Explore",
               links: [
                 {
-                  text: "10 Years in Norfolk",
+                  text: "Serving Hampton Roads",
                   href: "#hero"
                 },
                 {
