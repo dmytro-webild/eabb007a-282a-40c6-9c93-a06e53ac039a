@@ -1,0 +1,13 @@
+src/components/Layout.tsx
+src/components/sections/contact/ContactAnchorDetails.tsx
+src/components/sections/faq/FaqTrackedRows.tsx
+src/components/sections/features/FeaturesCalloutWatch.tsx
+src/components/sections/features/FeaturesVerticalWordmark.tsx
+src/components/sections/features/ProcessExplodedParts.tsx
+src/components/sections/footer/FooterWordmark.tsx
+src/components/sections/gallery/GallerySinglePart.tsx
+src/components/sections/hero/HeroWordmarkDial.tsx
+src/components/sections/metrics/MetricsMechanicalHeart.tsx
+src/components/sections/product/ProductPartsLedger.tsx
+src/components/sections/testimonial/TestimonialAxisCounter.tsx
+src/pages/HomePage.tsx
