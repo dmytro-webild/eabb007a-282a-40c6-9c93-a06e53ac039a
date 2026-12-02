@@ -30,7 +30,7 @@ export default function HomePage() {
 
       <div id="hero" data-webild-section="HeroWordmarkDial" data-webild-section-id="HeroWordmarkDial-1" data-section="hero">
         <HeroWordmarkDial
-          title="AV 10Y"
+          title="SONIC AV"
           modelPose={{}}
           colorLabel="Service"
           items={[
@@ -38,8 +38,8 @@ export default function HomePage() {
               name: "Home Theater"
             }
           ]}
-          modelLabel="Years"
-          model="10YRS"
+          modelLabel="Craft"
+          model="NORFOLK"
           introDelay={2.6}
           media="model"
           productImageAlt="Custom home audio installation in Hampton Roads living room"
@@ -154,8 +154,8 @@ export default function HomePage() {
 
       <div id="metrics" data-webild-section="MetricsMechanicalHeart" data-webild-section-id="MetricsMechanicalHeart-1" data-section="metrics" data-scene>
         <MetricsMechanicalHeart
-          titleMuted="Decade"
-          title="Craft"
+          titleMuted="AV"
+          title="Craftsmanship"
           items={[
             {
               label: "Authorized Brands",
@@ -166,9 +166,9 @@ export default function HomePage() {
               value: "Serving Norfolk and surrounding coastal communities with personalized residential AV solutions."
             }
           ]}
-          counterFrom={1}
-          counterTo={10}
-          counterSuffix="yr"
+          counterFrom={50}
+          counterTo={100}
+          counterSuffix="+"
           tone="dark"
           model={[
             {
