@@ -32,21 +32,17 @@ export default function HomePage() {
         <HeroWordmarkDial
           title="SONIC AV"
           modelPose={{}}
-          colorLabel="Featured Audio"
+          colorLabel="Service"
           items={[
-            {
-              name: "Sony WH-1000XM5"
-            },
             {
               name: "Home Theater"
             }
           ]}
           modelLabel="Craft"
-          model="SONY HEADPHONES"
+          model="NORFOLK"
           introDelay={2.6}
           media="model"
-          productImageSrc="photo://pair of black Sony over ear wireless noise canceling headphones"
-          productImageAlt="Pair of Sony over-ear wireless noise canceling headphones"
+          productImageAlt="Custom home audio installation in Hampton Roads living room"
         />
       </div>
 
