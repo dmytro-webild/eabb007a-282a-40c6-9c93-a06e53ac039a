@@ -44,9 +44,9 @@ export default function HomePage() {
           modelLabel="Craft"
           model="SONY HEADPHONES"
           introDelay={2.6}
-          media="model"
-          productImageSrc="photo://pair of black Sony over ear wireless noise canceling headphones"
-          productImageAlt="Pair of Sony over-ear wireless noise canceling headphones"
+          media="image"
+          productImageSrc="data:image/webp;base64,UklGRooHAABXRUJQVlA4IH4HAABQLgCdASqEALQAPp1GnkmlpCMhK1IrELATiWkA08ilLWa/K1+fC7NO4N6YD9p9QD+Of130M87P59/q/YJ6Nf7l+xX+pB+/n1bt126n9gs677MlrfgCYCuGkwgS117sLzSoceOG/oxHb7NweAhCMOhXHFW/cpQZ00daML0A6u9+MRgWTNieRf+548i7J5I6Y4FsK93mox0RzNpAkglbrhNFNLCjIYmaYv2tADCj+xItVYpXx4hlmGn9hO7YOyhS7FbYJknpZRDgN7htahgjZDJQUi3+EsLJ4Bpb7HfKe75482U7YHuT/IoRt6ElAgWZkurH8VNm+1jqvO2MBcOr74liqa2VNgAE09d5AUOhNiBkvpB9/+gUq+eMSzWIsT7QNqvdSnAAeJDiXMbGe8gQGCN8veipASIdzdSMwRLXRcfSCcXDfuygM3ageULV+0g8pKjpdJXcMusO6sK1CjyTcGUWBPKkAIKu+bvwIRja6Ac/lE2jZi93iFUwNvQAAP76XgBiZ5DkSY//QyOuZNLdWQ8LMZMbZpEQMuW3qzuKr9AIhX7l374hHETYbB1ji4rk2CbFP9H/VPxjuYSOUFDz+kO3EqkAc4uE4nAZlHhk15eb60hwM7BgINiEH8v2AHilKgeX9a4AKWrq9dSUrWK/geCbxaiBrOz/glLFKwkOJO2UGns/WygHDBV+9jbUwJ3ISiVoeH5FWD/ytb2I9XZJWBTh/Pm719iRDqTxU2SIVGVihhn620Y131XWu+XYm4bwutuFBgmuuZi63FvxH9CQedP6/vap39rNmC+/d3kN7EHg3LFkJBtiuPoGKkR2mVQ8Ic4n6T/G08ZxKg7aTC+CuBV5IbwLwsldKmv4z+AX/ZrUnmmOkJG5cFjXoR4ZdEoe+ACoWSHGwcNc2LRN2qiF8njA9bFw+mJ63Zo1V6BLKjqao6ojAoO5p/G62rL4SBBVTil0nuDdHHwa0sRPt7o9ylNXl7DoLQknv4q5J8PC1VosJB+MXdXCkdSpbGZMCV+PCzS/e5xSpXA1+zHhLYFrUuSE48NCa0pbznuSqttCVTkrYrzMn6ks3DLGTtXQRz6L8T/CkyCO2RmSKuId8gx+zBIDgtYtzf/OB9g+sojXKrZ3yz1/yL58rkw3f0if++40fj5RXGj6dqV/nX7PV7HVkdAK0IASb/TLcocSK6uF/2ZSAcrA3aZSG8yBb9wn3HlsufTZW3ToiCdpBuJt8lCCd2YVwys8kIYZdZiP62GbUPM2aGwZze+PWRth75JjcSh/gkzfTBfD/kaGQRdngDO9BpqepaBqjbfUHMsfAi7ijXBwGsDsYheEAGlBW8J3wC1QQBZAnxADxP4zxn/iorZI0Swy0QxR8eIK8UAXrNVLNOAKyXxZoehPFiH5qtY9d2tWP8SVnHnGDeUf7fPwSG8U0"
+          productImageAlt="Sony WH-1000XM5 wireless noise-canceling headphones"
         />
       </div>
 
