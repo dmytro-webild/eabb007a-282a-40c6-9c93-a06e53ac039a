@@ -58,9 +58,7 @@ export default function HomePage() {
               description: "Eliminate wireless dead zones with robust mesh networks, backed by direct local help and setup walkthroughs."
             }
           ]}
-          media="image"
-          productImageSrc="https://img.b2bpic.net/free-vector/realistic-mockup-living-room-with-big-plasma-tv-flat-gray-wall-black-stand_1441-2201.jpg"
-          productImageAlt="realistic mockup of living room with big plasma tv on flat gray wall, black stand"
+          media="none"
         />
       </div>
 

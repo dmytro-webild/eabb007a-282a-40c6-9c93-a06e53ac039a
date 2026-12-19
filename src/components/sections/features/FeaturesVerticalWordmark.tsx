@@ -15,7 +15,7 @@ type FeaturesVerticalWordmarkProps = {
   script?: string;
   items?: Item[];
   model?: ModelChapter;
-  media?: "model" | "image";
+  media?: "model" | "image" | "none";
   productImageSrc?: string;
   productImageAlt?: string;
   ariaLabel?: string;
@@ -99,13 +99,13 @@ const FeaturesVerticalWordmark = ({
             </motion.div>
             {media === "model" ? (
               <div aria-hidden data-model-anchor className="relative aspect-[3/4] w-[min(62vw,18rem)] lg:w-[clamp(15rem,21vw,20rem)]" />
-            ) : (
+            ) : media === "image" && productImageSrc ? (
               <WatchProductPhoto
                 imageSrc={productImageSrc}
                 imageAlt={productImageAlt}
                 className="relative aspect-[3/4] w-[min(62vw,18rem)] rounded-none lg:w-[clamp(15rem,21vw,20rem)]"
               />
-            )}
+            ) : null}
           </div>
 
           <div className="relative hidden items-end lg:flex">
