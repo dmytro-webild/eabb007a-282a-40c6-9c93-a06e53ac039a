@@ -10,7 +10,6 @@ import FaqTrackedRows from "@/components/sections/faq/FaqTrackedRows";
 import TestimonialAxisCounter from "@/components/sections/testimonial/TestimonialAxisCounter";
 import ContactAnchorDetails from "@/components/sections/contact/ContactAnchorDetails";
 import ScrollToneBackdrop from "@/components/kit/ScrollToneBackdrop";
-import ModelStage from "@/components/kit/ModelStage";
 import LoaderRingProgress from "@/components/loaders/LoaderRingProgress";
 
 export default function HomePage() {
@@ -21,11 +20,6 @@ export default function HomePage() {
       />
 
       <StrandField />
-
-      <ModelStage
-        src="https://storage.googleapis.com/webild/default/models/headphones-over-ear/model.b17a312a533f.glb"
-        scale={1.5}
-      />
 
       <LoaderRingProgress
 
@@ -64,11 +58,9 @@ export default function HomePage() {
               description: "Eliminate wireless dead zones with robust mesh networks, backed by direct local help and setup walkthroughs."
             }
           ]}
-          model={{
-            ry: 360
-          }}
-          media="model"
-          productImageAlt="Modern Norfolk home living room with mounted television and audio speakers"
+          media="image"
+          productImageSrc="https://img.b2bpic.net/free-vector/realistic-mockup-living-room-with-big-plasma-tv-flat-gray-wall-black-stand_1441-2201.jpg"
+          productImageAlt="realistic mockup of living room with big plasma tv on flat gray wall, black stand"
         />
       </div>
 
@@ -77,20 +69,7 @@ export default function HomePage() {
           counter="01 / 07"
           title="Custom Theater"
           description="Custom 4K projection display paired with architectural surround sound built into a Norfolk living room."
-          model={{
-            ry: 360,
-            rz: -90,
-            rx: -108,
-            radius: 4,
-            scale: 2.1,
-            y: -0.45,
-            sm: {
-              radius: 6,
-              scale: 1.3,
-              y: -0.3
-            }
-          }}
-          media="model"
+          media="image"
           productImageSrc="https://img.b2bpic.net/free-photo/garbage-table-with-empty-beer-drink-bottle-food-rubbish-placed-living-room_482257-10551.jpg"
           productImageAlt="Garbage table with empty beer drink bottle and food rubbish placed in living room"
         />
