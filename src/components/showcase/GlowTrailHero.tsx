@@ -383,13 +383,13 @@ const GlowTrailHero = ({ title, accentText, description, primaryButton, secondar
 
   return (
     <MotionConfig reducedMotion="user">
-      <section ref={stageRef} aria-label={ariaLabel} className={cn("relative isolate h-svh min-h-[34rem] w-full touch-pan-y overflow-hidden bg-background text-foreground", className)}>
+      <section ref={stageRef} aria-label={ariaLabel} className={cn("relative isolate min-h-[70vh] py-20 md:py-28 lg:py-36 w-full touch-pan-y overflow-hidden bg-background text-foreground flex flex-col justify-center", className)}>
         <div ref={hostRef} aria-hidden="true" className="pointer-events-none absolute inset-0 -z-10" />
         <div aria-hidden="true" className="pointer-events-none absolute bottom-0 left-0 -z-10 h-[max(90vw,90svh)] w-[max(180vw,170svh)] -translate-x-1/2 translate-y-1/2 bg-background/70 mask-[radial-gradient(circle,black_25%,transparent_65%)]" />
-        <div className="relative flex h-full flex-col justify-end pb-12 lg:pb-20">
-          <div className="w-[var(--container)] mx-auto px-[var(--gutter)] flex flex-col gap-4">
-            <div className="flex flex-col items-start gap-4 lg:max-w-[65%]">
-              <h1 aria-label={title} className="text-[length:max(6.25rem,24.3056vw)] font-[family-name:var(--font-heading)] leading-[0.85] font-light text-balance text-foreground uppercase tracking-tight">
+        <div className="relative w-full">
+          <div className="w-[var(--container)] mx-auto px-[var(--gutter)] flex flex-col">
+            <div className="flex flex-col items-start gap-5 max-w-3xl">
+              <h1 aria-label={title} className="text-4xl sm:text-6xl lg:text-7xl font-[family-name:var(--font-heading)] leading-[0.95] font-light text-balance text-foreground uppercase tracking-tight">
                 {words.map(({ word, accent: lift }, i) => (
                   <Fragment key={i}>
                     {i > 0 && " "}
@@ -411,7 +411,7 @@ const GlowTrailHero = ({ title, accentText, description, primaryButton, secondar
                 initial={{ y: 16, opacity: 0 }}
                 animate={{ y: 0, opacity: 1 }}
                 transition={{ duration: 0.7, delay: 0.3 + words.length * 0.06, ease: EASE }}
-                className="text-[length:var(--text-body-lg)] leading-relaxed text-balance text-foreground/80 lg:max-w-[85%]"
+                className="text-[length:var(--text-body-lg)] leading-relaxed text-balance text-foreground/80 max-w-2xl"
               >
                 {description}
               </motion.p>
@@ -419,7 +419,7 @@ const GlowTrailHero = ({ title, accentText, description, primaryButton, secondar
                 initial={{ y: 16, opacity: 0 }}
                 animate={{ y: 0, opacity: 1 }}
                 transition={{ duration: 0.7, delay: 0.42 + words.length * 0.06, ease: EASE }}
-                className="mt-3 flex flex-wrap items-center gap-4 lg:mt-4"
+                className="mt-2 flex flex-wrap items-center gap-4"
               >
                 <a href={primaryButton.href} className="btn-primary">
                   {primaryButton.text}
