@@ -1,4 +1,5 @@
-import HeroWordmarkDial from "@/components/sections/hero/HeroWordmarkDial";
+import GlowTrailHero from "@/components/showcase/GlowTrailHero";
+import StrandField from "@/components/kit/StrandField";
 import FeaturesVerticalWordmark from "@/components/sections/features/FeaturesVerticalWordmark";
 import GallerySinglePart from "@/components/sections/gallery/GallerySinglePart";
 import ProcessExplodedParts from "@/components/sections/features/ProcessExplodedParts";
@@ -19,6 +20,8 @@ export default function HomePage() {
 
       />
 
+      <StrandField />
+
       <ModelStage
         src="https://storage.googleapis.com/webild/default/models/headphones-over-ear/model.b17a312a533f.glb"
         scale={1.5}
@@ -28,21 +31,19 @@ export default function HomePage() {
 
       />
 
-      <div id="hero" data-webild-section="HeroWordmarkDial" data-webild-section-id="HeroWordmarkDial-1" data-section="hero">
-        <HeroWordmarkDial
+      <div id="hero" data-webild-section="GlowTrailHero" data-webild-section-id="GlowTrailHero-1" data-section="hero">
+        <GlowTrailHero
           title="SONIC AV"
-          modelPose={{}}
-          colorLabel="Service"
-          items={[
-            {
-              name: "Home Theater"
-            }
-          ]}
-          modelLabel="Craft"
-          model="NORFOLK"
-          introDelay={2.6}
-          media="model"
-          productImageAlt="Custom home audio installation in Hampton Roads living room"
+          accentText="AV"
+          description="Custom home audio, 4K home theater installation, and tailored sound setups built directly into living spaces across Norfolk and Hampton Roads."
+          primaryButton={{
+            text: "Explore Services",
+            href: "#finishes"
+          }}
+          secondaryButton={{
+            text: "Free Consultation",
+            href: "#contact"
+          }}
         />
       </div>
 
