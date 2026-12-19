@@ -59,8 +59,8 @@ export default function HomePage() {
             }
           ]}
           media="image"
-          productImageSrc="photo://modern living room audio visual entertainment center"
-          productImageAlt="Modern Norfolk home living room with mounted television and audio speakers"
+          productImageSrc="https://img.b2bpic.net/free-vector/realistic-mockup-living-room-with-big-plasma-tv-flat-gray-wall-black-stand_1441-2201.jpg"
+          productImageAlt="realistic mockup of living room with big plasma tv on flat gray wall, black stand"
         />
       </div>
 
